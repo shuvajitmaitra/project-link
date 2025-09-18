@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Download Our Mobile Apps</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+      body {
+        background: linear-gradient(45deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+      }
+      .main-container {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        padding: 3rem;
+        margin: 2rem auto;
+        max-width: 1000px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        animation: glow 2s ease-in-out infinite alternate;
+      }
+      @keyframes glow {
+        from {
+          box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        to {
+          box-shadow: 0 15px 35px rgba(102, 126, 234, 0.3);
+        }
+      }
+      .app-section {
+        background: white;
+        border-radius: 15px;
+        padding: 2rem;
+        margin-bottom: 2rem;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        transition: transform 0.4s ease;
+      }
+      .app-section:hover {
+        transform: translateY(-5px);
+      }
+      .download-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+      .store-btn {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 1rem 1.5rem;
+        border-radius: 50px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        min-width: 180px;
+        justify-content: center;
+      }
+      .store-btn:hover {
+        transform: scale(1.05);
+        text-decoration: none;
+      }
+      .appstore-btn {
+        background: linear-gradient(135deg, #000000 0%, #333333 100%);
+        color: white;
+      }
+      .appstore-btn:hover {
+        background: linear-gradient(135deg, #333333 0%, #000000 100%);
+        color: white;
+      }
+      .playstore-btn {
+        background: linear-gradient(135deg, #00c853 0%, #00b140 100%);
+        color: white;
+      }
+      .playstore-btn:hover {
+        background: linear-gradient(135deg, #00b140 0%, #00c853 100%);
+        color: white;
+      }
+      .icon {
+        width: 24px;
+        height: 24px;
+        fill: currentColor;
+      }
+      .credentials-section {
+        background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+        border-radius: 15px;
+        padding: 2rem;
+        margin-top: 2rem;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+      }
+      .credentials-section h3 {
+        color: #333;
+        margin-bottom: 1rem;
+      }
+      .credential-item {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-bottom: 0.5rem;
+        padding: 0.5rem;
+        background: rgba(255, 255, 255, 0.7);
+        border-radius: 8px;
+      }
+      h1 {
+        color: white;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+      }
+      .app-title {
+        color: #667eea;
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+      }
+      .app-description {
+        color: #555;
+        font-size: 1.1rem;
+        margin-bottom: 2rem;
+      }
+      @media (max-width: 768px) {
+        .main-container {
+          margin: 1rem;
+          padding: 1.5rem;
+        }
+        .download-buttons {
+          flex-direction: column;
+          align-items: center;
+        }
+        .store-btn {
+          width: 100%;
+          max-width: 250px;
+        }
+      }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="container-fluid p-4">
+      <div class="main-container">
+        <h1 class="text-center mb-5">Download Our Amazing Apps</h1>
+        <p class="text-center text-white mb-4" style="font-size: 1.2rem">
+          Experience innovative mobile solutions tailored for your success!
+        </p>
+
+        <!-- App 1: SkillBNK -->
+        <div class="app-section">
+          <h2 class="app-title text-center">SkillBNK</h2>
+          <p class="app-description text-center">
+            Empower your learning journey with SkillBNK – the ultimate platform for skill development and professional growth.
+          </p>
+          <div class="download-buttons">
+            <a href="https://apps.apple.com/us/app/bootcamps-hub/id6476014062" target="_blank" class="store-btn appstore-btn">
+              App Store
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.bootcampshub.ai" target="_blank" class="store-btn playstore-btn">
+              Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- App 2: Quick Skill -->
+        <div class="app-section">
+          <h2 class="app-title text-center">Quick Skill</h2>
+          <p class="app-description text-center">
+            Master new skills quickly with Quick Skill – your go-to app for on-the-go learning and development.
+          </p>
+          <div class="download-buttons">
+            <a href="https://apps.apple.com/us/app/quick-skill/id6749635937" target="_blank" class="store-btn appstore-btn"> App Store </a>
+            <a href="https://play.google.com/store/apps/details?id=com.quickskill" target="_blank" class="store-btn playstore-btn">
+              Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- Credentials for App 1 only -->
+        <div class="credentials-section">
+          <h3 class="text-center mb-3">Credentials for SkillBNK</h3>
+          <div class="row justify-content-center">
+            <div class="col-md-6">
+              <div class="credential-item"><strong>Username:</strong> shuvajitmaitra@gmail.com</div>
+              <div class="credential-item"><strong>Password:</strong> shuvajit</div>
+              <p class="text-center mt-3 small text-muted">
+                Please keep these credentials secure and use them responsibly for accessing SkillBNK features.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
